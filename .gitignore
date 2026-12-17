@@ -1,0 +1,25 @@
+# 运行期产物 / 模型（体积大，不进仓库）
+out/
+logs/
+models/
+*.part
+
+# 第三方运行库二进制（按 README 自己放）
+deps/*.dll
+deps/*.a
+deps/*.7z
+deps/include/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
